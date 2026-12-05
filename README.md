@@ -1,0 +1,1 @@
+"G:\Illustrarations\Таблицы скриптов"
